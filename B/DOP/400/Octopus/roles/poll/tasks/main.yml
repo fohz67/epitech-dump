@@ -1,0 +1,13 @@
+- name: Upload poll service file
+  ansible.builtin.copy:
+    src: poll.service
+    dest: ../files/poll.service
+
+- name: Install poll dependencies
+  # IDK
+
+- name: Ensure poll service is running and enabled
+  ansible.builtin.service:
+    name: poll
+    state: started
+    enabled: yes

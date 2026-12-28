@@ -1,0 +1,16 @@
+- name: Install Redis
+  ansible.builtin.apt:
+    name: redis-server
+    state: present
+
+- name: Configure Redis
+  ansible.builtin.template:
+    src: redis.conf
+    dest: ../files/redis.conf
+  notify: restart redis
+
+- name: Ensure Redis is running and enabled
+  ansible.builtin.service:
+    name: redis
+    state: started
+    enabled: yes

@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2023
-** B-CPE-200-TLS-2-1-corewar-eddy.gardes
+** B-CPE-200-TLS-2-1-corewar
 ** File description:
 ** write_args
 */

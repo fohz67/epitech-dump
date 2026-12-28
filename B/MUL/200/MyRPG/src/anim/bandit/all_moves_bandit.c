@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2023
-** B-MUL-200-TLS-2-1-myrpg-eddy.gardes
+** B-MUL-200-TLS-2-1-myrpg
 ** File description:
 ** all_moves_bandit
 */

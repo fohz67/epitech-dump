@@ -5,3 +5,4 @@
 *.json
 *.log
 *.out
+.DS_Store

@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2022
-** B-PSU-100-TLS-1-1-navy-benjamin.gayaud
+** B-PSU-100-TLS-1-1-navy
 ** File description:
 ** loop.c
 */

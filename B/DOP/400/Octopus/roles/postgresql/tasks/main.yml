@@ -1,0 +1,20 @@
+- name: Install PostgreSQL
+  ansible.builtin.apt:
+    name: postgresql-16
+    state: present
+
+- name: Ensure the PostgreSQL service is running
+  ansible.builtin.service:
+    name: postgresql
+    state: started
+    enabled: yes
+
+- name: Create the database user
+  postgresql_user:
+    name: paul
+    password: democracyIsFragile
+    role_attr_flags: NOSUPERUSER,NOCREATEDB
+
+- name: Create the database
+  postgresql_db:
+    name: paul

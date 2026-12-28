@@ -1,6 +1,6 @@
 ##
 ## EPITECH PROJECT, 2022
-## B-MAT-100-TLS-1-1-103cipher-samy.nasset
+## B-MAT-100-TLS-1-1-103cipher
 ## File description:
 ## Makefile
 ##

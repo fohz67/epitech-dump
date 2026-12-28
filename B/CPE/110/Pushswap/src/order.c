@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2022
-** B-CPE-110-TLS-1-1-pushswap-benjamin.gayaud
+** B-CPE-110-TLS-1-1-pushswap
 ** File description:
 ** order.c
 */

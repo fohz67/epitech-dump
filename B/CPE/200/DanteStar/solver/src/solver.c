@@ -1,6 +1,6 @@
 /*
 ** EPITECH PROJECT, 2022
-** B-CPE-200-TLS-2-1-dante-benjamin.gayaud
+** B-CPE-200-TLS-2-1-dante
 ** File description:
 ** solver.c
 */

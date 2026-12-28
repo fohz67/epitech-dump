@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+
+import sys
+import math
+
+
+def get_number_by_str(s):
+    try:
+        return float(s)
+    except ValueError:
+        print_error("Bad input.")
+        sys.exit(84)
+
+
+def check_num(s):
+    return s.replace('.', '', 1).isdigit() or (s.startswith('-') and s[1:].replace('.', '', 1).isdigit())
+
+
+def harmonic(n, prev_harmonic, new_value):
+    if n > 1 and prev_harmonic != 0:
+        return n / ((1 / prev_harmonic * (n - 1)) + (1 / new_value))
+    else:
+        return 0
+
+
+def quadriatic(n, prev_std_dev, prev_mean, new_value):
+    if n == 1:
+        return prev_mean
+
+    return math.sqrt(((prev_std_dev ** 2 + prev_mean ** 2) * (n - 1) + new_value ** 2) / n)
+
+
+def arithmetic(n, prev_mean, new_value):
+    return (prev_mean * (n - 1) + new_value) / n
+
+
+def deviation(n, prev_std_dev, prev_mean, new_value):
+    if n == 1:
+        return prev_std_dev
+
+    new_mean = arithmetic(n, prev_mean, new_value)
+    new_squares_sum = (prev_std_dev ** 2 + prev_mean ** 2) * (n - 1) + new_value ** 2
+
+    return math.sqrt(new_squares_sum / n - new_mean ** 2)
+
+
+def print_error(message):
+    print(message)
+    sys.exit(84)
+
+
+def print_usage():
+    print("USAGE")
+    print("\t./206neutrinos n a h sd")
+    print("DESCRIPTION")
+    print("\tn\tnumber of values")
+    print("\ta\tarithmetic mean")
+    print("\th\tharmonic mean")
+    print("\tsd\tstandard deviation")
+
+
+def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "-h":
+        print_usage()
+        sys.exit(0)
+
+    if len(sys.argv) != 5 or not all(check_num(arg) for arg in sys.argv[1:]):
+        print_error("Bad usage.")
+
+    turn = 0
+    n = float(sys.argv[1])
+    mean = float(sys.argv[2])
+    harmonic_mean = float(sys.argv[3])
+    std_dev = float(sys.argv[4])
+
+    if n < 0 or mean <= 0 or harmonic_mean <= 0 or std_dev < 0:
+        print_error("Invalid argument given")
+
+    while True:
+        if turn > 0:
+            value = input("\nEnter next value: ").strip()
+        else:
+            value = input("Enter next value: ").strip()
+
+        if value == "END":
+            break
+
+        if not check_num(value):
+            print_error("Invalid next value given")
+
+        new_value = get_number_by_str(value)
+
+        if new_value <= 0:
+            print_error("Invalid next value given")
+
+        n += 1
+        new_mean = arithmetic(n, mean, new_value)
+        new_harmonic = harmonic(n, harmonic_mean, new_value)
+        new_rms = quadriatic(n, std_dev, mean, new_value)
+        new_std_dev = deviation(n, std_dev, mean, new_value)
+        mean = new_mean
+
+        if isinstance(new_harmonic, float):
+            harmonic_mean = new_harmonic
+
+        std_dev = new_std_dev
+
+        print(f"\tNumber of values:\t{int(n)}")
+        print(f"\tStandard deviation:\t{new_std_dev:.2f}")
+        print(f"\tArithmetic mean:\t{new_mean:.2f}")
+        print(f"\tRoot mean square:\t{new_rms:.2f}")
+
+        if isinstance(new_harmonic, str):
+            print(f"\tHarmonic mean:\t{new_harmonic}")
+        else:
+            print(f"\tHarmonic mean:\t\t{f'{new_harmonic:.2f}'}")
+
+        turn += 1
+
+
+if __name__ == "__main__":
+    main()
