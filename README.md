@@ -1,216 +1,209 @@
 # Epitech Dump
-My entire EPITECH education here in one GitHub repository.
 
-### Attention students
-Press CTRL + F to search the project you want.
-Beware EPITECH students... -42 will automatically be given to copiers.
+My EPITECH projects, sorted by year and by subject.
 
-### Information
-Projects are saved in the same way as at EPITECH, with everything organized within the "B" directory. This directory, in turn, contains all the modules, each of which houses projects separated by semester (100, 110, etc...).
+> **EPITECH students:** use this to understand, not to copy. A copied project means **-42**.
 
-Personal data, credentials and build files are left out.
+## Contents
 
-## Results
-`–` : no result saved.
+- **[Tek1](Tek1)**: [C Pool](#c-pool) · [Elementary Programming in C](#elementary-programming-in-c) · [Stumpers](#stumpers) · [Graphical Programming](#graphical-programming) · [Unix System Programming](#unix-system-programming) · [Mathematics](#mathematics) · [Bootstraps](#bootstraps)
+- **[Tek2](Tek2)**: [Paradigms Pool](#paradigms-pool) · [x86-64 Assembly](#x86-64-assembly) · [Functional Programming](#functional-programming) · [Network Programming](#network-programming) · [DevOps](#devops) · [Mathematics](#mathematics-1)
+- **[Bonus](Bonus)**: [my_tokarray](Bonus/my_tokarray)
+- **[Written work](#written-work)**
 
-## 1st year
+`–` means that I have not kept the result.
 
-### B-CPE-100
-| Projet | Résultat |
-|--------|----------|
-| [Count Island](B/CPE/100/Count%20Island) | 100% |
-| [CPool Day 1](B/CPE/100/CPool%20Day%201) | 100% |
-| [CPool Day 2](B/CPE/100/CPool%20Day%202) | 100% |
-| [CPool Day 3](B/CPE/100/CPool%20Day%203) | 55,5% |
-| [CPool Day 4](B/CPE/100/CPool%20Day%204) | 66,7% |
-| [CPool Day 5](B/CPE/100/CPool%20Day%205) | 75% |
-| [CPool Day 6](B/CPE/100/CPool%20Day%206) | 28,6% |
-| [CPool Day 7](B/CPE/100/CPool%20Day%207) | 83,3% |
-| [CPool Day 8](B/CPE/100/CPool%20Day%208) | 60% |
-| [CPool Day 9](B/CPE/100/CPool%20Day%209) | 33,3% |
-| [CPool Day 10](B/CPE/100/CPool%20Day%2010) | 16,7% |
-| [CPool Day 11](B/CPE/100/CPool%20Day%2011) | 18,2% |
-| [CPool Day 12](B/CPE/100/CPool%20Day%2012) | 0% |
-| [CPool Day 13](B/CPE/100/CPool%20Day%2013) | 0% |
-| [Rush 1](B/CPE/100/Rush%201) | 100% |
-| [Rush 2](B/CPE/100/Rush%202) | 75% |
-| [Star](B/CPE/100/Star) | 100% |
-| [Workshop Lib](B/CPE/100/Workshop%20Lib) | – |
+## Tek1 · 1st year
 
-`Final Grade : A`
+### C Pool
 
-### B-CPE-101
-| Projet | Résultat |
-|--------|----------|
-| [Bootstrap mini_printf](B/CPE/101/Bootstrap%20mini_printf) | – |
-| [mini_printf](B/CPE/101/mini_printf) | 100% |
-| [my_printf](B/CPE/101/my_printf) | 55% |
+`B-CPE-100` (final grade: A)
 
-`Final Grade : B`
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [Day 01](Tek1/C-Pool/Day-01) | Shell | Unix basics: files, permissions, archives | 100% |
+| [Day 02](Tek1/C-Pool/Day-02) | Shell | Shell commands and pipes | 100% |
+| [Day 03](Tek1/C-Pool/Day-03) | C | First C programs: displaying characters | 55.5% |
+| [Day 04](Tek1/C-Pool/Day-04) | C | Pointers | 66.7% |
+| [Day 05](Tek1/C-Pool/Day-05) | C | Iterative and recursive functions | 75% |
+| [Day 06](Tek1/C-Pool/Day-06) | C | String functions | 28.6% |
+| [Day 07](Tek1/C-Pool/Day-07) | C | Building a static library | 83.3% |
+| [Day 08](Tek1/C-Pool/Day-08) | C | Memory allocation | 60% |
+| [Day 09](Tek1/C-Pool/Day-09) | C | Macros and structures | 33.3% |
+| [Day 10](Tek1/C-Pool/Day-10) | C | Function pointers and `do-op` | 16.7% |
+| [Day 11](Tek1/C-Pool/Day-11) | C | Linked lists | 18.2% |
+| [Day 12](Tek1/C-Pool/Day-12) | C | Rewriting `cat` and `grep` | 0% |
+| [Star](Tek1/C-Pool/Star) | C | Draw a star of any size in the terminal | 100% |
+| [Count Island](Tek1/C-Pool/Count-Island) | C | Count and number the islands of a map | 100% |
+| [Rush 1](Tek1/C-Pool/Rush-1) | C | Draw rectangles in the terminal, five variants | 100% |
+| [Rush 2](Tek1/C-Pool/Rush-2) | C | Count how often letters appear in a text | 75% |
+| [Workshop Lib](Tek1/C-Pool/Workshop-Lib) | C | Workshop on the personal C library | – |
+| Day 13 | C | Empty repository | 0% |
 
-### B-CPE-110
-| Projet | Résultat |
-|--------|----------|
-| [Antman](B/CPE/110/Antman) | 65% |
-| [BSQ](B/CPE/110/BSQ) | 98% |
-| [Pushswap](B/CPE/110/Pushswap) | 48% |
+### Elementary Programming in C
 
-`Final Grade : A`
+`B-CPE-101` (final grade: B) · `B-CPE-110` (final grade: A) · `B-CPE-200` (final grade: C)
 
-### B-CPE-200
-| Projet | Résultat |
-|--------|----------|
-| [Corewar](B/CPE/200/Corewar) | CRASH |
-| [DanteStar](B/CPE/200/DanteStar) | 62% |
-| [Lem-In](B/CPE/200/Lem-In) | 71% |
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [mini_printf](Tek1/Elementary-Programming-in-C/mini_printf) | C | Small version of `printf` | 100% |
+| [my_printf](Tek1/Elementary-Programming-in-C/my_printf) | C | Rewrite of `printf` | 55% |
+| [BSQ](Tek1/Elementary-Programming-in-C/BSQ) | C | Find the biggest empty square in a map | 98% |
+| [pushswap](Tek1/Elementary-Programming-in-C/pushswap) | C | Sort numbers with two lists and few operations | 48% |
+| [antman](Tek1/Elementary-Programming-in-C/antman) | C | File compression (`antman`) and decompression (`giantman`) | 65% |
+| [dante](Tek1/Elementary-Programming-in-C/dante) | C | Maze generator and solver | 62% |
+| [lem_in](Tek1/Elementary-Programming-in-C/lem_in) | C | Move ants through an anthill with the shortest paths | 71% |
+| [corewar](Tek1/Elementary-Programming-in-C/corewar) | C | Assembler and virtual machine where programs fight | CRASH |
 
-`Final Grade : C`
+### Stumpers
 
-### B-CPE-210
-| Projet | Résultat |
-|--------|----------|
-| [Solo Stumper 1](B/CPE/210/Solo%20Stumper%201) | 100% |
-| [Stumper 1](B/CPE/210/Stumper%201) | FAIL |
-| [Stumper 2](B/CPE/210/Stumper%202) | FAIL |
-| [Stumper 3](B/CPE/210/Stumper%203) | FAIL |
-| [Stumper 4](B/CPE/210/Stumper%204) | FAIL |
-| [Stumper 5](B/CPE/210/Stumper%205) | – |
-| [Stumper 6](B/CPE/210/Stumper%206) | 100% |
+`B-CPE-210`
 
-### B-MAT-100
-| Projet | Résultat |
-|--------|----------|
-| [101pong](B/MAT/100/101pong) | 81% |
-| [102architect](B/MAT/100/102architect) | 78% |
-| [103cipher](B/MAT/100/103cipher) | 48% |
-| [104intersection](B/MAT/100/104intersection) | 70% |
-| [105torus](B/MAT/100/105torus) | 71% |
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [Solo Stumper 1](Tek1/Stumpers/Solo-Stumper-1) | C | `clean_str`: clean up the spaces of a string | 100% |
+| [Stumper 1](Tek1/Stumpers/Stumper-1) | C | `fractals`: draw text fractals | FAIL |
+| [Stumper 2](Tek1/Stumpers/Stumper-2) | C | `my_ginger`: collect tokens on a map in a limited number of moves | FAIL |
+| [Stumper 3](Tek1/Stumpers/Stumper-3) | C | `sandpile`: sandpile simulation | FAIL |
+| [Stumper 4](Tek1/Stumpers/Stumper-4) | C | `mixword`: hide a word in a grid of letters | FAIL |
+| [Stumper 5](Tek1/Stumpers/Stumper-5) | C | `lingo`: word guessing game | – |
+| [Stumper 6](Tek1/Stumpers/Stumper-6) | C | `hangman`: hangman game | 100% |
 
-`Final Grade : C`
+### Graphical Programming
 
-### B-MAT-110
-| Projet | Résultat |
-|--------|----------|
-| [106bombyx](B/MAT/110/106bombyx) | 69% |
-| [107transfer](B/MAT/110/107transfer) | 100% |
-| [108trigo](B/MAT/110/108trigo) | 100% |
-| [109titration](B/MAT/110/109titration) | 70% |
-| [110borwein](B/MAT/110/110borwein) | 100% |
+`B-MUL-100` · `B-MUL-200`
 
-`Final Grade : A`
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [my_hunter](Tek1/Graphical-Programming/my_hunter) | C | Duck Hunt-like game, with CSFML | 100% |
+| [my_radar](Tek1/Graphical-Programming/my_radar) | C | Air traffic simulation, with CSFML | 100% |
+| [my_paint](Tek1/Graphical-Programming/my_paint) | C | Drawing software, with CSFML | 100% |
+| [my_rpg](Tek1/Graphical-Programming/my_rpg) | C | Role-playing game, with CSFML | 100% |
 
-### B-MUL-100
-| Projet | Résultat |
-|--------|----------|
-| [MyHunter](B/MUL/100/MyHunter) | 100% |
-| [MyRadar](B/MUL/100/MyRadar) | 100% |
+### Unix System Programming
 
-### B-MUL-200
-| Projet | Résultat |
-|--------|----------|
-| [MyPaint](B/MUL/200/MyPaint) | 100% |
-| [MyRPG](B/MUL/200/MyRPG) | 100% |
+`B-PSU-100` · `B-PSU-200`
 
-### B-PRO-100
-| Projet | Résultat |
-|--------|----------|
-| [Argumentative Mail](B/PRO/100/Argumentative%20Mail) | 100% |
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [my_ls](Tek1/Unix-System-Programming/my_ls) | C | Rewrite of `ls` | 81% |
+| [my_sokoban](Tek1/Unix-System-Programming/my_sokoban) | C | Sokoban game in the terminal, with ncurses | 92% |
+| [navy](Tek1/Unix-System-Programming/navy) | C | Two-player battleship using Unix signals | CRASH |
+| [minishell1](Tek1/Unix-System-Programming/minishell1) | C | Basic Unix shell | 85% |
+| [minishell2](Tek1/Unix-System-Programming/minishell2) | C | Shell with pipes and redirections | 86% |
+| [42sh](Tek1/Unix-System-Programming/42sh) | C | Complete Unix shell | 58% |
 
-### B-PRO-200
-| Projet | Résultat |
-|--------|----------|
-| [3 Emails](B/PRO/200/3%20Emails) | 100% |
-| [Memo](B/PRO/200/Memo) | 100% |
-| [Writing an user guide](B/PRO/200/Writing%20an%20user%20guide) | 100% |
+### Mathematics
 
-### B-PSU-100
-| Projet | Résultat |
-|--------|----------|
-| [Bootstrap my_ls](B/PSU/100/Bootstrap%20my_ls) | – |
-| [Bootstrap my_sokoban](B/PSU/100/Bootstrap%20my_sokoban) | – |
-| [my_ls](B/PSU/100/my_ls) | 81% |
-| [my_navy](B/PSU/100/my_navy) | CRASH |
-| [my_sokoban](B/PSU/100/my_sokoban) | 92% |
+`B-MAT-100` (final grade: C) · `B-MAT-200` (final grade: A)
 
-### B-PSU-200
-| Projet | Résultat |
-|--------|----------|
-| [42sh](B/PSU/200/42sh) | 58% |
-| [Minishell 1](B/PSU/200/Minishell%201) | 85% |
-| [Minishell 2](B/PSU/200/Minishell%202) | 86% |
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [101pong](Tek1/Mathematics/101pong) | C | Path of a ball in 3D | 81% |
+| [102architect](Tek1/Mathematics/102architect) | C | Geometric transformations with matrices | 78% |
+| [103cipher](Tek1/Mathematics/103cipher) | C | Encryption with matrices | 48% |
+| [104intersection](Tek1/Mathematics/104intersection) | C | Intersections of a ray with 3D shapes | 70% |
+| [105torus](Tek1/Mathematics/105torus) | C | Solving fourth degree equations | 71% |
+| [106bombyx](Tek1/Mathematics/106bombyx) | C | Growth of a butterfly population | 69% |
+| [107transfer](Tek1/Mathematics/107transfer) | C | Transfer functions | 100% |
+| [108trigo](Tek1/Mathematics/108trigo) | C | Trigonometry on matrices | 100% |
+| [109titration](Tek1/Mathematics/109titration) | C | Finding the equivalence point of a titration | 70% |
+| [110borwein](Tek1/Mathematics/110borwein) | C | Numerical computation of Borwein integrals | 100% |
 
-## 2nd year
+### Bootstraps
 
-### B-ASM-400
-| Projet | Résultat |
-|--------|----------|
-| [minilibc](B/ASM/400/minilibc) | – |
+`B-CPE-101` · `B-PSU-100`
 
-### B-DOP-400
-| Projet | Résultat |
-|--------|----------|
-| [my_marvin](B/DOP/400/my_marvin) | – |
-| [Octopus](B/DOP/400/Octopus) | – |
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [mini_printf](Tek1/Bootstraps/mini_printf) | C | Variadic functions | – |
+| [my_ls](Tek1/Bootstraps/my_ls) | C | Reading file information | – |
+| [my_sokoban](Tek1/Bootstraps/my_sokoban) | C | First steps with ncurses | – |
 
-### B-ENG-400
-| Projet | Résultat |
-|--------|----------|
-| [Dream Job](B/ENG/400/Dream%20Job) | – |
+## Tek2 · 2nd year
 
-### B-FUN-400
-| Projet | Résultat |
-|--------|----------|
-| [Wolfram](B/FUN/400/Wolfram) | – |
+### Paradigms Pool
 
-### B-MAT-400
-| Projet | Résultat |
-|--------|----------|
-| [206neutrinos](B/MAT/400/206neutrinos) | – |
+`B-PDG-300`
 
-### B-NWP-400
-| Projet | Résultat |
-|--------|----------|
-| [my_ftp](B/NWP/400/my_ftp) | 100% |
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [Day 01](Tek2/Paradigms-Pool/Day-01) | Haskell | First functions, lists | – |
+| [Day 02](Tek2/Paradigms-Pool/Day-02) | Haskell | `Maybe`, input/output, `doop` | – |
+| [Day 03](Tek2/Paradigms-Pool/Day-03) | Haskell | Data types and trees | – |
+| [Day 04 AM](Tek2/Paradigms-Pool/Day-04-AM) | C | Pointers and memory | – |
+| [Day 04 PM](Tek2/Paradigms-Pool/Day-04-PM) | C | Linked list of integers | – |
+| [Day 05](Tek2/Paradigms-Pool/Day-05) | C | String object in C | – |
+| [Day 06](Tek2/Paradigms-Pool/Day-06) | C++ | First C++ programs and classes | – |
+| [Day 07 AM](Tek2/Paradigms-Pool/Day-07-AM) | C++ | Classes and namespaces (Star Trek theme) | – |
+| [Day 08](Tek2/Paradigms-Pool/Day-08) | C++ | Operator overloading (droids) | – |
+| [Day 09](Tek2/Paradigms-Pool/Day-09) | C++ | Inheritance (RPG characters) | – |
+| [Day 10](Tek2/Paradigms-Pool/Day-10) | C++ | Abstract classes and interfaces (fruits) | – |
+| [Day 11](Tek2/Paradigms-Pool/Day-11) | C++ | Directory lister, exceptions | – |
+| [Day 12](Tek2/Paradigms-Pool/Day-12) | C++ | Toy Story: revision of the week | – |
+| [Day 13](Tek2/Paradigms-Pool/Day-13) | C++ | Templates and smart pointers | – |
 
-### B-PDG-300
-| Projet | Résultat |
-|--------|----------|
-| [Day 1](B/PDG/300/Day%201) | – |
-| [Day 2](B/PDG/300/Day%202) | – |
-| [Day 3](B/PDG/300/Day%203) | – |
-| [Day 4 AM](B/PDG/300/Day%204%20AM) | – |
-| [Day 4 PM](B/PDG/300/Day%204%20PM) | – |
-| [Day 5](B/PDG/300/Day%205) | – |
-| [Day 6](B/PDG/300/Day%206) | – |
-| [Day 7 AM](B/PDG/300/Day%207%20AM) | – |
-| [Day 8](B/PDG/300/Day%208) | – |
-| [Day 9](B/PDG/300/Day%209) | – |
-| [Day 10](B/PDG/300/Day%2010) | – |
-| [Day 11](B/PDG/300/Day%2011) | – |
-| [Day 12](B/PDG/300/Day%2012) | – |
-| [Day 13](B/PDG/300/Day%2013) | – |
+### x86-64 Assembly
 
-### B-PRO-400
-| Projet | Résultat |
-|--------|----------|
-| [Back in line](B/PRO/400/Back%20in%20line) | – |
-| [Report](B/PRO/400/Report) | – |
-| [Slideshow](B/PRO/400/Slideshow) | – |
+`B-ASM-400`
 
-## 3rd year
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [minilibc](Tek2/x86-64-Assembly/minilibc) | ASM | C library functions rewritten in assembly | – |
 
-### B-ENG-500
-| Projet | Résultat |
-|--------|----------|
-| [TECH 4 Destination](B/ENG/500/TECH%204%20Destination) | – |
+### Functional Programming
 
-### B-PRO-510
-| Projet | Résultat |
-|--------|----------|
-| [Brochure](B/PRO/510/Brochure) | – |
-| [Devil's advocate](B/PRO/510/Devil%27s%20advocate) | – |
+`B-FUN-400`
+
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [wolfram](Tek2/Functional-Programming/wolfram) | Haskell | Elementary cellular automaton in the terminal | – |
+
+### Network Programming
+
+`B-NWP-400`
+
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [my_ftp](Tek2/Network-Programming/my_ftp) | C | FTP server | 100% |
+
+### DevOps
+
+`B-DOP-400`
+
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [my_marvin](Tek2/DevOps/my_marvin) | Groovy, YAML | Jenkins instance configured as code | – |
+| [octopus](Tek2/DevOps/octopus) | YAML | Deployment of an application with Ansible | – |
+
+### Mathematics
+
+`B-MAT-400`
+
+| Project | Language | Description | Result |
+|---|---|---|---|
+| [206neutrinos](Tek2/Mathematics/206neutrinos) | Python | Means and standard deviation of measurements | – |
 
 ## Bonus
-| Projet | Description |
-|--------|-------------|
-| [my_tokarray](Bonus/my_tokarray) | Split a string into an array of strings, in C |
+
+| Project | Language | Description |
+|---|---|---|
+| [my_tokarray](Bonus/my_tokarray) | C | Split a string into an array of strings |
+
+## Written work
+
+The documents contain personal data, so they are not published.
+
+| Year | Module | Document | Result |
+|---|---|---|---|
+| Tek1 | `B-PRO-100` | Argumentative Mail | 100% |
+| Tek1 | `B-PRO-200` | 3 Emails | 100% |
+| Tek1 | `B-PRO-200` | Memo | 100% |
+| Tek1 | `B-PRO-200` | Writing a user guide | 100% |
+| Tek2 | `B-PRO-400` | Back in line | – |
+| Tek2 | `B-PRO-400` | Report | – |
+| Tek2 | `B-PRO-400` | Slideshow | – |
+| Tek2 | `B-ENG-400` | Dream Job | – |
+| Tek3 | `B-PRO-510` | Brochure | – |
+| Tek3 | `B-PRO-510` | Devil's advocate | – |
+| Tek3 | `B-ENG-500` | TECH 4 Destination | – |
